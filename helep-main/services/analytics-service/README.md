@@ -17,3 +17,4 @@ Run locally:
 pip install -r requirements.txt
 KAFKA_BOOTSTRAP=localhost:9092 DB_PATH=./analytics.db uvicorn app.main:app --port 8005
 ```
+// Comment added for GitHub commit

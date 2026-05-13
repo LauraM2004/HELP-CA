@@ -132,7 +132,7 @@ kubectl get hpa -n helep -w
 **Show:** `analytics-service-hpa` scaling from 2 to 3+ replicas under CPU pressure.
 
 ---
-
+//working
 ## Segment 7 — CI/CD Pipeline (7:15–7:45)
 
 **Show GitHub Actions:**
@@ -158,3 +158,4 @@ kubectl get hpa -n helep -w
 - [ ] Screen resolution: 1920×1080 minimum
 - [ ] Microphone checked
 - [ ] Export as MP4, < 10 minutes
+// Comment added for GitHub commit

@@ -24,3 +24,4 @@ Run locally:
 pip install -r requirements.txt
 KAFKA_BOOTSTRAP=localhost:9092 DB_PATH=./dispatch.db uvicorn app.main:app --port 8003
 ```
+// Comment added for GitHub commit

@@ -4,3 +4,4 @@ description: HELEP notification-service sub-chart (SMS/push simulation)
 type: application
 version: 1.0.0
 appVersion: "1.0.0"
+// Comment added for GitHub commit

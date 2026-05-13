@@ -8,3 +8,4 @@ metadata:
 data:
   KAFKA_BOOTSTRAP: {{ .Values.global.kafkaBootstrap | quote }}
   MATCHER: {{ .Values.global.matcher | quote }}
+// Comment added for GitHub commit

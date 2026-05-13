@@ -50,3 +50,4 @@ def list_all(limit: int = 100) -> list[sqlite3.Row]:
         return c.execute(
             "SELECT * FROM notifications ORDER BY id DESC LIMIT ?", (limit,)
         ).fetchall()
+// Comment added for GitHub commit

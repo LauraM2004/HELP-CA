@@ -135,3 +135,4 @@ async def confirm(body: ConfirmIn):
         raise HTTPException(404, "no matching assignment")
     await publish("responder.confirmed", {"incident_id": body.incident_id, "status": "EN_ROUTE"}, key=body.incident_id)
     return {"ok": True}
+// Comment added for GitHub commit

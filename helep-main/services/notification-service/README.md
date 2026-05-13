@@ -15,3 +15,4 @@ Run locally:
 pip install -r requirements.txt
 KAFKA_BOOTSTRAP=localhost:9092 DB_PATH=./notif.db uvicorn app.main:app --port 8004
 ```
+// Comment added for GitHub commit

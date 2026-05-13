@@ -124,3 +124,4 @@ Students must identify these AND add **2 additional patterns** of their own — 
 - Real audio/video upload — `sos-service` stamps a fake `sim://` URI.
 - Real GPS — caller passes lat/lon in JSON.
 - Real police view UI — `/stats/*` endpoints are JSON only.
+// Comment added for GitHub commit

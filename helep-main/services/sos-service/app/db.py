@@ -59,3 +59,4 @@ def cancel(iid: str, uid: str) -> Optional[sqlite3.Row]:
 def get(iid: str) -> Optional[sqlite3.Row]:
     with conn() as c:
         return c.execute("SELECT * FROM incidents WHERE id=?", (iid,)).fetchone()
+// Comment added for GitHub commit

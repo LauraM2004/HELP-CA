@@ -87,3 +87,4 @@ def crime_map() -> list[sqlite3.Row]:
 def event_summary() -> list[sqlite3.Row]:
     with conn() as c:
         return c.execute("SELECT stream, n FROM event_counts ORDER BY n DESC").fetchall()
+// Comment added for GitHub commit

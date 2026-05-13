@@ -106,3 +106,4 @@ def release_assignment(incident_id: str) -> None:
 def list_danger_zones() -> list[sqlite3.Row]:
     with conn() as c:
         return c.execute("SELECT * FROM danger_zones").fetchall()
+// Comment added for GitHub commit

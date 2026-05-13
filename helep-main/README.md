@@ -193,3 +193,4 @@ Submit via: **https://forms.gle/9QCvLTMV3CSZpxPc8**
 - [x] L4 Design Process Document (`design-process-template.md` → export to `design.pdf`)
 - [x] L3 Patterns Document (`patterns-template.md` → export to `patterns.pdf`)
 - [x] Demo video script (`DEMO-SCRIPT.md`)
+// Comment added for GitHub commit

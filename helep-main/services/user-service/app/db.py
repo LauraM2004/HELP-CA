@@ -67,3 +67,4 @@ def add_contact(uid: str, name: str, phone: str) -> None:
 def list_contacts(uid: str) -> list[sqlite3.Row]:
     with conn() as c:
         return c.execute("SELECT * FROM contacts WHERE user_id = ?", (uid,)).fetchall()
+// Comment added for GitHub commit

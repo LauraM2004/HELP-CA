@@ -226,3 +226,4 @@ SOA with a central ESB (Enterprise Service Bus) could provide service separation
 - [x] Every choice traced to an SRS line, an NFR, or an ASR
 - [x] 3 ADRs included (ADR-001, ADR-002, ADR-003)
 - [x] Word count ≈ 2,500 words
+// Comment added for GitHub commit

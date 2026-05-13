@@ -25,3 +25,4 @@ global:
   kafkaBootstrap: "helep-kafka-kafka-bootstrap.helep.svc.cluster.local:9092"
   jwtSecret: "change-me"
   matcher: "nearest"
+// Comment added for GitHub commit

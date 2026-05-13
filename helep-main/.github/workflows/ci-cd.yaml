@@ -169,3 +169,4 @@ jobs:
           kubectl rollout status deployment/notification-service -n helep --timeout=120s
           kubectl rollout status deployment/analytics-service -n helep --timeout=120s
           echo "All deployments healthy!"
+// Comment added for GitHub commit

@@ -72,3 +72,4 @@ nodeExporter:
 
 kubeStateMetrics:
   enabled: true
+// Comment added for GitHub commit

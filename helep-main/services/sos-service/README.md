@@ -20,3 +20,4 @@ Run locally:
 pip install -r requirements.txt
 KAFKA_BOOTSTRAP=localhost:9092 JWT_SECRET=dev DB_PATH=./sos.db uvicorn app.main:app --port 8002
 ```
+// Comment added for GitHub commit

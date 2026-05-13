@@ -29,3 +29,4 @@ kubectl get kafka helep-kafka -n ${NAMESPACE} \
   -o jsonpath='{.status.listeners[?(@.name=="plain")].bootstrapServers}{"\n"}'
 
 echo "Done! Kafka cluster is ready."
+// Comment added for GitHub commit

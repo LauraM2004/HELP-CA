@@ -27,3 +27,4 @@ dependencies:
   - name: analytics-service
     version: "1.0.0"
     repository: "file://charts/analytics-service"
+// Comment added for GitHub commit
